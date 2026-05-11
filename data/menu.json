@@ -1,0 +1,67 @@
+{
+    "menu" : [
+        {
+            "kategori": "makanan",
+            "nama": "bubur Ayam",
+            "deskripsi": "enak dan lezat",
+            "harga": "12000",
+            "gambar":  "buburAyam.jpeg",
+        },
+        {
+            "kategori": "makanan",
+            "nama": "bubur Receh",
+            "deskripsi": "enak dan lezat",
+            "harga": "15000",
+            "gambar":  "buburReceh.jpeg",
+        },
+        {
+            "kategori": "makanan",
+            "nama": "gorengan",
+            "deskripsi": "enak ",
+            "harga": "1000",
+            "gambar":  "gorengan.jpeg",
+        },
+        {
+            "kategori": "makanan",
+            "nama": "nasi Uduk",
+            "deskripsi": "enak dan gurih",
+            "harga": "6000",
+            "gambar":  "nasiUduk.jpeg",
+        },
+        {
+            "kategori": "makanan",
+            "nama": "sate",
+            "deskripsi": "lezat",
+            "harga": "20000",
+            "gambar":  "sate.jpeg",
+        },
+        {
+            "kategori": "minuman",
+            "nama": "es jeruk",
+            "deskripsi": "segar dan nikmat",
+            "harga": "3000",
+            "gambar":  "esJeruk.jpg",
+        },
+        {
+            "kategori": "minuman",
+            "nama": "es teh",
+            "deskripsi": "segar",
+            "harga": "2500",
+            "gambar":  "esTeh.jpg",
+        },
+        {
+            "kategori": "minuman",
+            "nama": "teh anget",
+            "deskripsi": "meneghangatkan tubuh",
+            "harga": "2000",
+            "gambar":  "tehAnget.jpeg",
+        },
+        {
+            "kategori": "minuman",
+            "nama": "es teler",
+            "deskripsi": "segar dan nikmat",
+            "harga": "7000",
+            "gambar":  "esTeler.jpeg",
+        },
+    ]
+}
